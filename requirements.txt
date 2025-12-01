@@ -22,7 +22,7 @@ cycler==0.12.1
     # via matplotlib
 faker==37.8.0
     # via transaction-enrichment-ml (pyproject.toml)
-fonttools==4.60.1
+fonttools==4.61.0
     # via matplotlib
 gitdb==4.0.12
     # via gitpython
