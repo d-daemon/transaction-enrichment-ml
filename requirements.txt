@@ -72,7 +72,7 @@ pillow==11.3.0
     # via
     #   matplotlib
     #   streamlit
-protobuf==6.32.1
+protobuf==6.33.5
     # via streamlit
 pyarrow==21.0.0
     # via streamlit
